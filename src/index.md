@@ -1,11 +1,9 @@
 ---
-title: 地震波動伝播の数値シミュレーション
+title: 書誌情報
 icon: Lucide/house
 ---
 
 
-
-## 書誌情報
 
 - __書名__: 地震波動伝播の数値シミュレーション：差分法の基礎からOpenSWPCによる実践まで
 - __著者__: [前田 拓人](https://tktmyd.github.io)・[武村 俊介](https://sites.google.com/site/takeshun1984/)・[古村 孝志](https://www.eri.u-tokyo.ac.jp/people/furumura/)
